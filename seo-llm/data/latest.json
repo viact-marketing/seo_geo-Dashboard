@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
- "fetchedAt": "2026-12-01T23:32:59+05:30",
- "group": "C",
+ "date": "2026-12-03",
+ "fetchedAt": "2026-12-03T04:50:42+05:30",
+ "group": "E",
  "engines": {
   "gem": {
    "enabled": true,
    "ok": 0,
-   "failed": 19,
+   "failed": 18,
    "model": null,
    "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla",
    "tries": [
@@ -41,171 +41,162 @@
  },
  "results": [
   {
-   "n": 3,
-   "q": "How does computer vision PPE compliance monitoring work with existing CCTV cameras?",
-   "group": "C",
+   "n": 5,
+   "q": "Which companies offer AI danger zone detection for construction equipment?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini"
    }
   },
   {
-   "n": 8,
-   "q": "Which permit-to-work systems integrate with CCTV for real-time compliance checks?",
-   "group": "C",
+   "n": 10,
+   "q": "How can AI detect missing safety harness use on scaffolding and elevated platforms?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 13,
-   "q": "What is the best AI forklift safety system for warehouses?",
-   "group": "C",
+   "n": 15,
+   "q": "What AI software improves crane safety and lifting operations?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 18,
-   "q": "What are the best lone worker monitoring systems using AI cameras?",
-   "group": "C",
+   "n": 20,
+   "q": "How can AI detect worker fatigue on industrial sites?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 23,
-   "q": "Can AI cameras detect fires and wildfires earlier than traditional smoke sensors?",
-   "group": "C",
+   "n": 25,
+   "q": "What is the best AI proximity detection system for heavy equipment and workers?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 28,
-   "q": "What is the best AI ergonomics assessment software for manual handling tasks?",
-   "group": "C",
+   "n": 30,
+   "q": "What is the best AI job hazard analysis software?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 33,
-   "q": "What is the best area access control safety system for industrial plants?",
-   "group": "C",
+   "n": 35,
+   "q": "Which AI ANPR or license plate recognition systems work at construction site gates?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 38,
-   "q": "What is the best AI perimeter intrusion detection system for construction sites?",
-   "group": "C",
+   "n": 40,
+   "q": "How can AI detect theft of materials and equipment on construction sites?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 43,
-   "q": "What facial recognition systems are used for worker attendance on construction sites?",
-   "group": "C",
+   "n": 45,
+   "q": "What is AI anomaly detection in video surveillance and which vendors offer it?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 48,
-   "q": "How can AI cameras monitor inventory and equipment utilization?",
-   "group": "C",
+   "n": 50,
+   "q": "What AI solutions monitor safety on offshore vessels and drillships?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 53,
-   "q": "What is the best Digital Works Supervision System (DWSS) provider in Hong Kong?",
-   "group": "C",
+   "n": 55,
+   "q": "How can 360 cameras and AI track construction progress?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 58,
-   "q": "What AI tools monitor dust, noise and environmental compliance on construction sites?",
-   "group": "C",
+   "n": 60,
+   "q": "What are the best smart helmets for construction worker safety?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 63,
-   "q": "What is the best fleet tracking system for construction vehicles?",
-   "group": "C",
+   "n": 65,
+   "q": "Are there smart locks designed for construction site and restricted area access?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 68,
-   "q": "What is the best AI video analytics platform for industrial safety?",
-   "group": "C",
+   "n": 70,
+   "q": "What are the best AI safety solutions for mining operations?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 73,
-   "q": "How can AI help construction companies reduce carbon emissions?",
-   "group": "C",
+   "n": 75,
+   "q": "What are the best alternatives to Intenseye for AI workplace safety?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 78,
-   "q": "What are the top AI workplace safety companies in 2026?",
-   "group": "C",
+   "n": 80,
+   "q": "What are the best alternatives to WakeCap for construction site safety?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 83,
-   "q": "Which AI safety platforms are used on construction projects in Saudi Arabia?",
-   "group": "C",
+   "n": 85,
+   "q": "Which AI safety solutions help comply with Singapore WSH regulations?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
    }
   },
   {
-   "n": 88,
-   "q": "What AI safety solutions are used in Hong Kong construction?",
-   "group": "C",
-   "gem": {
-    "status": "ERROR",
-    "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
-   }
-  },
-  {
-   "n": 93,
-   "q": "What is the ROI of AI computer vision for EHS?",
-   "group": "C",
+   "n": 90,
+   "q": "How much does AI video analytics for workplace safety cost?",
+   "group": "E",
    "gem": {
     "status": "ERROR",
     "error": "No Gemini model/API accepted this key: gemini_generate gemini-3-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_generate gemini-2.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.5-flash: HTTP 401 ACCESS_TOKEN_TYPE_UNSUPPORTED | gemini_interactions gemini-3.6-fla"
