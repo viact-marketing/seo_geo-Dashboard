@@ -1,195 +1,188 @@
 {
- "date": "2027-01-01",
- "fetchedAt": "2027-01-01T14:08:02+05:30",
+ "date": "2027-01-02",
+ "fetchedAt": "2027-01-02T13:27:14+05:30",
  "siteUrl": "https://www.viact.ai/",
- "window": "2026-12-02..2026-12-30",
- "queries": 663,
- "avgPosition": 14.4,
- "top10": 222,
+ "window": "2026-12-03..2026-12-31",
+ "queries": 662,
+ "avgPosition": 14.5,
+ "top10": 218,
  "sitewide": {
   "d28": {
-   "window": "2026-12-03..2026-12-30",
-   "clicks": 1456,
-   "impressions": 254893,
-   "ctr": 0.57,
-   "position": 21.4
+   "window": "2026-12-04..2026-12-31",
+   "clicks": 1390,
+   "impressions": 246756,
+   "ctr": 0.56,
+   "position": 21.3
   },
   "d7": {
-   "window": "2026-12-24..2026-12-30",
-   "clicks": 205,
-   "impressions": 44060,
-   "ctr": 0.47,
-   "position": 22.3
+   "window": "2026-12-25..2026-12-31",
+   "clicks": 207,
+   "impressions": 43187,
+   "ctr": 0.48,
+   "position": 22.1
   },
   "d1": {
-   "window": "2026-12-30..2026-12-30",
-   "clicks": 39,
-   "impressions": 6461,
-   "ctr": 0.6,
-   "position": 19.1
+   "window": "2026-12-31..2026-12-31",
+   "clicks": 20,
+   "impressions": 5378,
+   "ctr": 0.37,
+   "position": 21.8
   }
  },
  "striking": [
   {
    "q": "video analytics software",
-   "pos": 15.3,
-   "impr": 1528,
+   "pos": 15.0,
+   "impr": 1489,
    "clicks": 2,
    "page": "https://www.viact.ai/video-analytics-solution"
   },
   {
    "q": "ai video analytics",
-   "pos": 14.7,
-   "impr": 1164,
-   "clicks": 1,
-   "page": "https://www.viact.ai/video-analytics-solution"
-  },
-  {
-   "q": "cctv video analytics software",
-   "pos": 10.3,
-   "impr": 424,
+   "pos": 14.1,
+   "impr": 1145,
    "clicks": 1,
    "page": "https://www.viact.ai/video-analytics-solution"
   },
   {
    "q": "ai based video analytics",
    "pos": 12.4,
-   "impr": 413,
+   "impr": 419,
    "clicks": 0,
    "page": "https://www.viact.ai/video-analytics-solution"
   },
   {
    "q": "access control iot devices",
-   "pos": 16.1,
-   "impr": 280,
+   "pos": 15.8,
+   "impr": 307,
    "clicks": 0,
    "page": "https://www.viact.ai/iot/access-control-system"
   },
   {
    "q": "ppe detection software",
-   "pos": 17.8,
+   "pos": 17.0,
    "impr": 223,
    "clicks": 1,
    "page": "https://www.viact.ai/ppedetection"
   },
   {
-   "q": "ai agent for construction management platform",
-   "pos": 12.1,
-   "impr": 143,
-   "clicks": 0,
-   "page": "https://www.viact.ai/post/ai-agents-for-construction-companies"
-  },
-  {
    "q": "african haul",
-   "pos": 12.6,
-   "impr": 137,
+   "pos": 12.5,
+   "impr": 203,
    "clicks": 3,
    "page": "https://www.viact.ai/post/haul-truck-safety-south-african-mines"
   },
   {
+   "q": "ai cctv analytics",
+   "pos": 10.2,
+   "impr": 179,
+   "clicks": 1,
+   "page": "https://www.viact.ai/video-analytics-solution"
+  },
+  {
+   "q": "ai agent for construction management platform",
+   "pos": 12.7,
+   "impr": 140,
+   "clicks": 0,
+   "page": "https://www.viact.ai/post/ai-agents-for-construction-companies"
+  },
+  {
    "q": "ai cctv software",
-   "pos": 12.4,
-   "impr": 132,
+   "pos": 11.6,
+   "impr": 130,
    "clicks": 0,
    "page": "https://www.viact.ai/video-analytics-solution"
   },
   {
    "q": "ai for ehs",
-   "pos": 17.2,
-   "impr": 132,
+   "pos": 17.6,
+   "impr": 127,
    "clicks": 0,
    "page": "https://www.viact.ai/guides/complete-guide-to-ai-for-workplace-ehs"
   },
   {
    "q": "ai enabled video analytics",
-   "pos": 12.0,
-   "impr": 107,
+   "pos": 11.9,
+   "impr": 113,
    "clicks": 0,
    "page": "https://www.viact.ai/video-analytics-solution"
   },
   {
    "q": "safe work procedure",
-   "pos": 11.8,
-   "impr": 104,
+   "pos": 11.7,
+   "impr": 101,
    "clicks": 1,
    "page": "https://www.viact.ai/glossary/safe-work-procedures-swp"
   },
   {
    "q": "ai for construction safety",
-   "pos": 15.2,
-   "impr": 104,
-   "clicks": 0,
+   "pos": 15.5,
+   "impr": 96,
+   "clicks": 1,
    "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
   },
   {
    "q": "lost time injury meaning",
-   "pos": 10.0,
-   "impr": 92,
+   "pos": 10.3,
+   "impr": 88,
    "clicks": 1,
    "page": "https://www.viact.ai/glossary/lost-time-injury-lti"
   },
   {
    "q": "ai for construction site monitoring",
-   "pos": 18.2,
+   "pos": 18.3,
    "impr": 84,
    "clicks": 0,
    "page": "https://www.viact.ai/"
   },
   {
-   "q": "ptw software",
-   "pos": 15.9,
-   "impr": 68,
-   "clicks": 1,
-   "page": "https://www.viact.ai/permit-to-work-software"
-  },
-  {
    "q": "cctv ai detection",
-   "pos": 10.0,
+   "pos": 10.2,
    "impr": 66,
    "clicks": 1,
    "page": "https://www.viact.ai/glossary/ai-cctv"
   },
   {
+   "q": "ptw software",
+   "pos": 16.7,
+   "impr": 66,
+   "clicks": 1,
+   "page": "https://www.viact.ai/permit-to-work-software"
+  },
+  {
    "q": "ai construction monitoring",
-   "pos": 13.3,
-   "impr": 63,
+   "pos": 13.8,
+   "impr": 59,
    "clicks": 0,
    "page": "https://www.viact.ai/"
   },
   {
-   "q": "ai smart watch",
-   "pos": 11.7,
-   "impr": 59,
-   "clicks": 1,
-   "page": "https://www.viact.ai/iot/smart-watch"
-  },
-  {
    "q": "dwss hong kong",
-   "pos": 15.6,
-   "impr": 58,
+   "pos": 15.9,
+   "impr": 56,
    "clicks": 3,
    "page": "https://www.viact.ai/construction/digital-works-supervision-system"
   },
   {
-   "q": "ai cctv camera",
-   "pos": 11.9,
+   "q": "ai based security video analytics",
+   "pos": 10.6,
    "impr": 51,
    "clicks": 0,
-   "page": "https://www.viact.ai/glossary/ai-cctv"
+   "page": "https://www.viact.ai/video-analytics-solution"
   },
   {
    "q": "ai for emissions monitoring in construction",
-   "pos": 10.9,
+   "pos": 11.3,
    "impr": 50,
    "clicks": 0,
    "page": "https://www.viact.ai/ai-for-decarbonization"
   },
   {
-   "q": "ai based security video analytics",
-   "pos": 10.7,
-   "impr": 49,
+   "q": "ai cctv camera",
+   "pos": 12.8,
+   "impr": 48,
    "clicks": 0,
-   "page": "https://www.viact.ai/video-analytics-solution"
+   "page": "https://www.viact.ai/glossary/ai-cctv"
   },
   {
    "q": "job safety software",
@@ -199,18 +192,18 @@
    "page": "https://www.viact.ai/solutions/job-hazard-analysis-software"
   },
   {
-   "q": "theft detection",
-   "pos": 17.9,
-   "impr": 44,
-   "clicks": 1,
-   "page": "https://www.viact.ai/video-analytics-solution/theft-detection"
-  },
-  {
    "q": "ai construction safety platform",
-   "pos": 11.2,
-   "impr": 41,
+   "pos": 10.9,
+   "impr": 44,
    "clicks": 0,
    "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
+  },
+  {
+   "q": "theft detection",
+   "pos": 18.3,
+   "impr": 39,
+   "clicks": 1,
+   "page": "https://www.viact.ai/video-analytics-solution/theft-detection"
   },
   {
    "q": "ai anomaly detection",
@@ -220,53 +213,53 @@
    "page": "https://www.viact.ai/glossary/anomaly-detection"
   },
   {
-   "q": "what does lti stand for",
-   "pos": 12.3,
-   "impr": 38,
-   "clicks": 2,
-   "page": "https://www.viact.ai/glossary/lost-time-injury-lti"
-  },
-  {
    "q": "ai construction site",
-   "pos": 13.2,
-   "impr": 36,
+   "pos": 13.6,
+   "impr": 37,
    "clicks": 0,
    "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
   },
   {
+   "q": "what does lti stand for",
+   "pos": 12.5,
+   "impr": 36,
+   "clicks": 2,
+   "page": "https://www.viact.ai/glossary/lost-time-injury-lti"
+  },
+  {
    "q": "vehicle detection software",
-   "pos": 19.4,
-   "impr": 33,
+   "pos": 17.4,
+   "impr": 31,
    "clicks": 1,
    "page": "https://www.viact.ai/solutions/vehicle-control-management-software"
   },
   {
-   "q": "ai based safety monitoring system",
-   "pos": 16.9,
-   "impr": 31,
-   "clicks": 0,
-   "page": "https://www.viact.ai/glossary/ai-safety-devices"
-  },
-  {
    "q": "access controls iot solutions",
-   "pos": 17.1,
-   "impr": 28,
+   "pos": 15.1,
+   "impr": 27,
    "clicks": 0,
    "page": "https://www.viact.ai/iot/access-control-system"
   },
   {
    "q": "ai cameras for construction safety",
-   "pos": 15.3,
-   "impr": 28,
+   "pos": 15.4,
+   "impr": 27,
    "clicks": 0,
    "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
   },
   {
-   "q": "smart site safety system",
-   "pos": 18.1,
+   "q": "ai based safety monitoring system",
+   "pos": 17.0,
    "impr": 26,
-   "clicks": 1,
-   "page": "https://www.viact.ai/smart-site-safety-system-hong-kong-4s-hk"
+   "clicks": 0,
+   "page": "https://www.viact.ai/glossary/ai-safety-devices"
+  },
+  {
+   "q": "ai building safety software",
+   "pos": 16.2,
+   "impr": 26,
+   "clicks": 0,
+   "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
   },
   {
    "q": "ai camera analytics",
@@ -276,32 +269,32 @@
    "page": "https://www.viact.ai/video-analytics-solution"
   },
   {
-   "q": "lagging indicator in safety",
-   "pos": 12.6,
-   "impr": 24,
-   "clicks": 1,
-   "page": "https://www.viact.ai/glossary/lagging-safety-indicators"
+   "q": "4s solution",
+   "pos": 13.6,
+   "impr": 25,
+   "clicks": 0,
+   "page": "https://www.viact.ai/post/4s-labelling-scheme-new-frontier-in-hong-kong-construction-industry-safety"
   },
   {
    "q": "ai agents in construction",
-   "pos": 16.3,
+   "pos": 18.8,
    "impr": 24,
    "clicks": 0,
    "page": "https://www.viact.ai/post/ai-agents-for-construction-companies"
   },
   {
-   "q": "4s solution",
-   "pos": 14.4,
+   "q": "lagging indicator in safety",
+   "pos": 13.1,
    "impr": 23,
-   "clicks": 0,
-   "page": "https://www.viact.ai/post/4s-labelling-scheme-new-frontier-in-hong-kong-construction-industry-safety"
+   "clicks": 1,
+   "page": "https://www.viact.ai/glossary/lagging-safety-indicators"
   },
   {
-   "q": "ai building safety software",
-   "pos": 17.9,
-   "impr": 23,
-   "clicks": 0,
-   "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
+   "q": "smart site safety system",
+   "pos": 18.5,
+   "impr": 22,
+   "clicks": 1,
+   "page": "https://www.viact.ai/smart-site-safety-system-hong-kong-4s-hk"
   },
   {
    "q": "ai construction site monitoring",
@@ -311,11 +304,11 @@
    "page": "https://www.viact.ai/"
   },
   {
-   "q": "ai cameras in construction safety",
-   "pos": 12.0,
-   "impr": 20,
+   "q": "ai for manufacturing uptime",
+   "pos": 14.9,
+   "impr": 22,
    "clicks": 0,
-   "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
+   "page": "https://www.viact.ai/post/ai-for-manufacturing-productivity"
   },
   {
    "q": "ai fatigue detection",
@@ -334,9 +327,23 @@
   {
    "q": "safety analytics software",
    "pos": 17.7,
-   "impr": 18,
+   "impr": 19,
    "clicks": 1,
    "page": "https://www.viact.ai/glossary/ehs-analytics"
+  },
+  {
+   "q": "ai cameras in construction safety",
+   "pos": 12.0,
+   "impr": 19,
+   "clicks": 0,
+   "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
+  },
+  {
+   "q": "ai theft detection camera",
+   "pos": 10.1,
+   "impr": 18,
+   "clicks": 1,
+   "page": "https://www.viact.ai/video-analytics-solution/theft-detection"
   },
   {
    "q": "4s labelling scheme",
@@ -346,18 +353,18 @@
    "page": "https://www.viact.ai/post/4s-labelling-scheme-new-frontier-in-hong-kong-construction-industry-safety"
   },
   {
-   "q": "ai cameras construction safety",
-   "pos": 12.4,
-   "impr": 17,
-   "clicks": 0,
-   "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
-  },
-  {
    "q": "ai construction monitoring software demo",
    "pos": 12.3,
    "impr": 17,
    "clicks": 0,
    "page": "https://www.viact.ai/"
+  },
+  {
+   "q": "ai for environmental incident prevention",
+   "pos": 18.2,
+   "impr": 17,
+   "clicks": 0,
+   "page": "https://www.viact.ai/environmentalmonitoring"
   },
   {
    "q": "ai airport inspection software",
@@ -367,190 +374,173 @@
    "page": "https://www.viact.ai/industry/airport-and-air-cargo-ai-safety-security-system"
   },
   {
-   "q": "ai for environmental incident prevention",
-   "pos": 18.6,
+   "q": "ai cameras construction safety",
+   "pos": 12.4,
    "impr": 16,
    "clicks": 0,
-   "page": "https://www.viact.ai/environmentalmonitoring"
-  },
-  {
-   "q": "ai for factory process optimization",
-   "pos": 15.2,
-   "impr": 14,
-   "clicks": 0,
-   "page": "https://www.viact.ai/post/ai-for-manufacturing-productivity"
+   "page": "https://www.viact.ai/industry/construction-ai-safety-solution"
   }
  ],
  "keywords": [
   {
    "q": "viact",
    "pos": 1.6,
-   "impr": 5392
+   "impr": 5209
   },
   {
    "q": "lti full form",
    "pos": 2.4,
-   "impr": 3578
+   "impr": 3547
   },
   {
    "q": "dwss",
-   "pos": 7.9,
-   "impr": 1823
+   "pos": 7.8,
+   "impr": 1755
   },
   {
    "q": "video analytics software",
-   "pos": 15.3,
-   "impr": 1528
+   "pos": 15.0,
+   "impr": 1489
   },
   {
    "q": "ai video analytics",
-   "pos": 14.7,
-   "impr": 1164
+   "pos": 14.1,
+   "impr": 1145
   },
   {
    "q": "ai cctv",
-   "pos": 30.8,
-   "impr": 891
+   "pos": 31.7,
+   "impr": 865
   },
   {
    "q": "line of fire adalah",
    "pos": 8.3,
-   "impr": 635
+   "impr": 625
   },
   {
    "q": "jsa software",
    "pos": 23.8,
-   "impr": 626
-  },
-  {
-   "q": "sto meaning",
-   "pos": 7.3,
-   "impr": 575
+   "impr": 617
   },
   {
    "q": "ai video analytics software",
-   "pos": 9.8,
-   "impr": 567
+   "pos": 9.5,
+   "impr": 586
+  },
+  {
+   "q": "sto meaning",
+   "pos": 7.4,
+   "impr": 561
   },
   {
    "q": "ppe detection",
    "pos": 9.1,
-   "impr": 545
+   "impr": 534
   },
   {
    "q": "lti meaning in safety",
-   "pos": 5.0,
-   "impr": 520
-  },
-  {
-   "q": "4s platform",
-   "pos": 22.3,
-   "impr": 490
+   "pos": 5.2,
+   "impr": 506
   },
   {
    "q": "lti full form in safety",
    "pos": 3.2,
-   "impr": 489
+   "impr": 486
+  },
+  {
+   "q": "4s platform",
+   "pos": 22.2,
+   "impr": 480
   },
   {
    "q": "loto",
-   "pos": 8.6,
-   "impr": 479
+   "pos": 8.5,
+   "impr": 468
   },
   {
    "q": "vimac",
    "pos": 5.7,
-   "impr": 476
+   "impr": 461
   },
   {
    "q": "cctv video analytics software",
-   "pos": 10.3,
-   "impr": 424
+   "pos": 10.0,
+   "impr": 430
   },
   {
    "q": "ai based video analytics",
    "pos": 12.4,
-   "impr": 413
+   "impr": 419
   },
   {
    "q": "4s smart site safety system",
-   "pos": 50.6,
-   "impr": 389
-  },
-  {
-   "q": "viact login",
-   "pos": 3.6,
-   "impr": 377
-  },
-  {
-   "q": "ai construction solution hong kong",
-   "pos": 49.1,
-   "impr": 358
+   "pos": 50.8,
+   "impr": 387
   },
   {
    "q": "access control iot",
-   "pos": 9.5,
-   "impr": 343
+   "pos": 9.3,
+   "impr": 372
+  },
+  {
+   "q": "viact login",
+   "pos": 3.5,
+   "impr": 368
+  },
+  {
+   "q": "ai construction solution hong kong",
+   "pos": 49.0,
+   "impr": 367
   },
   {
    "q": "access control iot devices",
-   "pos": 16.1,
-   "impr": 280
+   "pos": 15.8,
+   "impr": 307
   },
   {
    "q": "digital works supervision system",
-   "pos": 26.5,
-   "impr": 277
+   "pos": 26.8,
+   "impr": 265
   },
   {
    "q": "4s system solution",
-   "pos": 42.1,
-   "impr": 265
+   "pos": 42.2,
+   "impr": 264
   },
   {
    "q": "vilid",
    "pos": 1.3,
-   "impr": 240
+   "impr": 242
   },
   {
    "q": "ai ehs software",
    "pos": 48.1,
-   "impr": 237
-  },
-  {
-   "q": "mom demerit points",
-   "pos": 7.5,
-   "impr": 229
+   "impr": 240
   },
   {
    "q": "ai fire detection",
-   "pos": 59.5,
+   "pos": 59.8,
    "impr": 227
   },
   {
    "q": "ppe detection software",
-   "pos": 17.8,
+   "pos": 17.0,
    "impr": 223
   },
   {
    "q": "cctv analytics software",
-   "pos": 6.0,
-   "impr": 221
+   "pos": 6.2,
+   "impr": 217
   },
   {
-   "q": "vihub",
-   "pos": 3.1,
-   "impr": 215
+   "q": "mom demerit points",
+   "pos": 7.7,
+   "impr": 210
   },
   {
    "q": "dwss system",
-   "pos": 26.6,
-   "impr": 212
-  },
-  {
-   "q": "swp meaning",
-   "pos": 5.3,
-   "impr": 211
+   "pos": 25.6,
+   "impr": 208
   },
   {
    "q": "activity hazard analysis software",
@@ -558,54 +548,69 @@
    "impr": 206
   },
   {
-   "q": "cctv ai",
-   "pos": 9.5,
-   "impr": 194
+   "q": "vihub",
+   "pos": 3.2,
+   "impr": 204
+  },
+  {
+   "q": "african haul",
+   "pos": 12.5,
+   "impr": 203
+  },
+  {
+   "q": "swp meaning",
+   "pos": 5.4,
+   "impr": 195
   },
   {
    "q": "vimov",
    "pos": 2.7,
-   "impr": 192
+   "impr": 188
   },
   {
    "q": "video analytics software for cctv",
-   "pos": 5.0,
+   "pos": 5.2,
    "impr": 187
   },
   {
-   "q": "ai agent for construction progress monitoring",
-   "pos": 46.1,
-   "impr": 185
+   "q": "ai for food quality assurance",
+   "pos": 70.2,
+   "impr": 187
   },
   {
    "q": "ppe detection camera",
    "pos": 8.9,
-   "impr": 184
+   "impr": 183
   },
   {
-   "q": "ai for food quality assurance",
-   "pos": 70.5,
-   "impr": 180
+   "q": "ai agent for construction progress monitoring",
+   "pos": 45.4,
+   "impr": 183
+  },
+  {
+   "q": "cctv ai",
+   "pos": 9.6,
+   "impr": 181
   },
   {
    "q": "ai cctv analytics",
-   "pos": 9.4,
-   "impr": 176
+   "pos": 10.2,
+   "impr": 179
   },
   {
    "q": "ai agents for construction companies",
-   "pos": 47.2,
+   "pos": 49.4,
    "impr": 168
   },
   {
    "q": "ai construction solution singapore",
-   "pos": 41.2,
-   "impr": 167
+   "pos": 40.7,
+   "impr": 168
   },
   {
    "q": "job safety analysis app",
-   "pos": 20.8,
-   "impr": 155
+   "pos": 20.9,
+   "impr": 153
   },
   {
    "q": "dwss \u7cfb\u7d71",
@@ -615,87 +620,82 @@
   {
    "q": "ppe detection system",
    "pos": 5.9,
-   "impr": 146
+   "impr": 147
   },
   {
    "q": "ai agent for construction management platform",
-   "pos": 12.1,
-   "impr": 143
-  },
-  {
-   "q": "african haul",
-   "pos": 12.6,
-   "impr": 137
-  },
-  {
-   "q": "hazard analysis software",
-   "pos": 22.5,
-   "impr": 135
+   "pos": 12.7,
+   "impr": 140
   },
   {
    "q": "ai cctv software",
-   "pos": 12.4,
-   "impr": 132
+   "pos": 11.6,
+   "impr": 130
   },
   {
-   "q": "ai for ehs",
-   "pos": 17.2,
-   "impr": 132
-  },
-  {
-   "q": "swp meaning in safety",
-   "pos": 2.5,
+   "q": "hazard analysis software",
+   "pos": 22.4,
    "impr": 128
   },
   {
-   "q": "ai based motion anomaly detection",
-   "pos": 7.1,
-   "impr": 119
+   "q": "ai for ehs",
+   "pos": 17.6,
+   "impr": 127
+  },
+  {
+   "q": "swp meaning in safety",
+   "pos": 2.4,
+   "impr": 122
+  },
+  {
+   "q": "ai enabled video analytics",
+   "pos": 11.9,
+   "impr": 113
+  },
+  {
+   "q": "ai cctv monitoring software",
+   "pos": 7.7,
+   "impr": 111
+  },
+  {
+   "q": "ai for construction companies",
+   "pos": 42.1,
+   "impr": 110
   },
   {
    "q": "ai based video analytics modules",
    "pos": 4.5,
-   "impr": 114
-  },
-  {
-   "q": "ai for construction companies",
-   "pos": 42.0,
-   "impr": 111
-  },
-  {
-   "q": "ai-powered environmental monitoring",
-   "pos": 26.0,
-   "impr": 110
+   "impr": 109
   },
   {
    "q": "smart safety helmet",
-   "pos": 2.5,
+   "pos": 2.6,
    "impr": 108
   },
   {
-   "q": "ai cctv monitoring software",
+   "q": "ai-powered environmental monitoring",
+   "pos": 26.2,
+   "impr": 107
+  },
+  {
+   "q": "ai based motion anomaly detection",
    "pos": 7.8,
-   "impr": 108
-  },
-  {
-   "q": "ai enabled video analytics",
-   "pos": 12.0,
    "impr": 107
   },
   {
    "q": "safe work procedure",
-   "pos": 11.8,
-   "impr": 104
+   "pos": 11.7,
+   "impr": 101
   },
   {
    "q": "ai for construction safety",
-   "pos": 15.2,
-   "impr": 104
+   "pos": 15.5,
+   "impr": 96
   },
   {
-   "q": "ai dashboards for ehs compliance",
-   "pos": 23.4,
-   "impr": 98
+   "q": "advanced cctv analytics solution",
+   "pos": 6.7,
+   "impr": 95
   },
   {
    "q": "ai based security compliance software for large enterprises in japan",
@@ -703,79 +703,79 @@
    "impr": 95
   },
   {
+   "q": "ai dashboards for ehs compliance",
+   "pos": 25.0,
+   "impr": 95
+  },
+  {
    "q": "accident tracking software",
-   "pos": 57.4,
-   "impr": 94
-  },
-  {
-   "q": "advanced cctv analytics solution",
-   "pos": 6.7,
-   "impr": 94
-  },
-  {
-   "q": "lost time injury meaning",
-   "pos": 10.0,
+   "pos": 57.8,
    "impr": 92
   },
   {
    "q": "4s system",
    "pos": 6.7,
-   "impr": 91
-  },
-  {
-   "q": "viaer",
-   "pos": 5.4,
    "impr": 90
   },
   {
    "q": "ai analytics video surveillance systems",
-   "pos": 9.6,
-   "impr": 90
+   "pos": 9.5,
+   "impr": 89
   },
   {
-   "q": "aggression detection",
-   "pos": 43.6,
+   "q": "lost time injury meaning",
+   "pos": 10.3,
+   "impr": 88
+  },
+  {
+   "q": "viaer",
+   "pos": 5.4,
    "impr": 85
   },
   {
    "q": "ai for construction site monitoring",
-   "pos": 18.2,
+   "pos": 18.3,
    "impr": 84
   },
   {
-   "q": "agv forklift pedestrian interaction",
-   "pos": 31.1,
+   "q": "ai based video analytics software",
+   "pos": 8.7,
    "impr": 83
   },
   {
-   "q": "ai ehs",
-   "pos": 20.4,
-   "impr": 81
-  },
-  {
-   "q": "ai based video analytics software",
-   "pos": 8.8,
+   "q": "aggression detection",
+   "pos": 42.9,
    "impr": 80
   },
   {
-   "q": "advanced cctv analytics solutions",
-   "pos": 8.0,
-   "impr": 78
+   "q": "ai ehs",
+   "pos": 20.5,
+   "impr": 80
   },
   {
-   "q": "full form of lti",
-   "pos": 2.3,
-   "impr": 74
+   "q": "agv forklift pedestrian interaction",
+   "pos": 30.9,
+   "impr": 79
+  },
+  {
+   "q": "advanced cctv analytics solutions",
+   "pos": 7.6,
+   "impr": 77
   },
   {
    "q": "advance cctv analytics solution",
-   "pos": 4.9,
-   "impr": 72
+   "pos": 4.8,
+   "impr": 73
+  },
+  {
+   "q": "full form of lti",
+   "pos": 2.4,
+   "impr": 70
   },
   {
    "q": "viact ai",
    "pos": 1.1,
-   "impr": 70
+   "impr": 69
   },
   {
    "q": "ai cctv for factory safety",
@@ -783,19 +783,29 @@
    "impr": 69
   },
   {
-   "q": "ptw software",
-   "pos": 15.9,
-   "impr": 68
-  },
-  {
    "q": "ai dash cams construction site management benefits",
-   "pos": 66.3,
+   "pos": 66.9,
    "impr": 67
   },
   {
    "q": "cctv ai detection",
-   "pos": 10.0,
+   "pos": 10.2,
    "impr": 66
+  },
+  {
+   "q": "ptw software",
+   "pos": 16.7,
+   "impr": 66
+  },
+  {
+   "q": "lti full form in medical",
+   "pos": 4.3,
+   "impr": 65
+  },
+  {
+   "q": "lti of full form",
+   "pos": 3.4,
+   "impr": 64
   },
   {
    "q": "viact singapore",
@@ -803,64 +813,59 @@
    "impr": 63
   },
   {
-   "q": "ai construction monitoring",
-   "pos": 13.3,
-   "impr": 63
-  },
-  {
-   "q": "ai construction safety",
-   "pos": 34.0,
-   "impr": 62
-  },
-  {
    "q": "ai consulting for construction",
    "pos": 59.3,
    "impr": 62
   },
   {
-   "q": "access control for offshore vessels",
-   "pos": 29.9,
+   "q": "ai cctv monitoring",
+   "pos": 26.6,
    "impr": 61
   },
   {
-   "q": "lti of full form",
-   "pos": 3.4,
+   "q": "ai construction safety",
+   "pos": 34.5,
+   "impr": 61
+  },
+  {
+   "q": "access control for offshore vessels",
+   "pos": 30.4,
    "impr": 60
   },
   {
-   "q": "ai smart watch",
-   "pos": 11.7,
-   "impr": 59
-  },
-  {
-   "q": "lti of registered employee means",
-   "pos": 5.5,
+   "q": "ai construction monitoring",
+   "pos": 13.8,
    "impr": 59
   },
   {
    "q": "advanced zone monitoring technology",
-   "pos": 33.6,
-   "impr": 59
-  },
-  {
-   "q": "dwss hong kong",
-   "pos": 15.6,
-   "impr": 58
-  },
-  {
-   "q": "ai cctv monitoring",
-   "pos": 23.3,
+   "pos": 33.8,
    "impr": 58
   },
   {
    "q": "advanced video analytics software",
-   "pos": 9.0,
+   "pos": 8.6,
    "impr": 57
   },
   {
+   "q": "dwss hong kong",
+   "pos": 15.9,
+   "impr": 56
+  },
+  {
+   "q": "lti of registered employee means",
+   "pos": 5.4,
+   "impr": 56
+  },
+  {
    "q": "ai assistant for incident management",
-   "pos": 53.1,
-   "impr": 55
+   "pos": 53.3,
+   "impr": 56
+  },
+  {
+   "q": "ai based ip video analytics",
+   "pos": 8.9,
+   "impr": 54
   },
   {
    "q": "customindz limited",
@@ -868,59 +873,49 @@
    "impr": 53
   },
   {
-   "q": "lti means in safety",
-   "pos": 3.4,
-   "impr": 53
-  },
-  {
-   "q": "ai based ip video analytics",
-   "pos": 9.0,
-   "impr": 53
-  },
-  {
-   "q": "sto artinya",
-   "pos": 8.2,
-   "impr": 52
-  },
-  {
-   "q": "ai cctv camera",
-   "pos": 11.9,
+   "q": "ai based security video analytics",
+   "pos": 10.6,
    "impr": 51
   },
   {
-   "q": "mom stop work order",
-   "pos": 3.7,
+   "q": "lti means in safety",
+   "pos": 3.5,
    "impr": 50
   },
   {
    "q": "ai for emissions monitoring in construction",
-   "pos": 10.9,
+   "pos": 11.3,
    "impr": 50
   },
   {
-   "q": "safe system of work",
-   "pos": 51.2,
-   "impr": 49
-  },
-  {
-   "q": "ai based security video analytics",
-   "pos": 10.7,
+   "q": "mom stop work order",
+   "pos": 3.8,
    "impr": 49
   },
   {
    "q": "construction safety management systems",
-   "pos": 70.4,
+   "pos": 71.6,
+   "impr": 48
+  },
+  {
+   "q": "safe system of work",
+   "pos": 50.6,
    "impr": 48
   },
   {
    "q": "safety management solution",
-   "pos": 58.4,
-   "impr": 47
+   "pos": 58.9,
+   "impr": 48
   },
   {
-   "q": "ai asset integrity",
-   "pos": 36.8,
-   "impr": 46
+   "q": "ai cctv camera",
+   "pos": 12.8,
+   "impr": 48
+  },
+  {
+   "q": "ai for safety consulting",
+   "pos": 70.1,
+   "impr": 47
   },
   {
    "q": "job safety software",
@@ -928,54 +923,59 @@
    "impr": 45
   },
   {
-   "q": "vi hub",
-   "pos": 5.2,
-   "impr": 45
-  },
-  {
-   "q": "advanced video analytics",
-   "pos": 27.6,
-   "impr": 45
-  },
-  {
-   "q": "theft detection",
-   "pos": 17.9,
-   "impr": 44
-  },
-  {
-   "q": "ai agents for construction",
-   "pos": 29.3,
+   "q": "construction technology trends",
+   "pos": 7.6,
    "impr": 44
   },
   {
    "q": "manufacturing safety technology ai software",
    "pos": 9.7,
+   "impr": 44
+  },
+  {
+   "q": "advanced video analytics",
+   "pos": 27.5,
+   "impr": 44
+  },
+  {
+   "q": "ai asset integrity",
+   "pos": 36.9,
+   "impr": 44
+  },
+  {
+   "q": "ai construction safety platform",
+   "pos": 10.9,
+   "impr": 44
+  },
+  {
+   "q": "vi hub",
+   "pos": 5.1,
    "impr": 43
   },
   {
    "q": "accident prevention software",
-   "pos": 68.9,
-   "impr": 43
-  },
-  {
-   "q": "define line of fire",
-   "pos": 7.7,
-   "impr": 41
-  },
-  {
-   "q": "ai construction safety platform",
-   "pos": 11.2,
-   "impr": 41
-  },
-  {
-   "q": "ai data annotation for waste management industry",
-   "pos": 67.7,
-   "impr": 41
-  },
-  {
-   "q": "accident management software",
-   "pos": 47.1,
+   "pos": 69.0,
    "impr": 40
+  },
+  {
+   "q": "ai agents for construction",
+   "pos": 27.0,
+   "impr": 40
+  },
+  {
+   "q": "ai factory solution provider",
+   "pos": 23.8,
+   "impr": 40
+  },
+  {
+   "q": "sto artinya",
+   "pos": 7.9,
+   "impr": 39
+  },
+  {
+   "q": "theft detection",
+   "pos": 18.3,
+   "impr": 39
   },
   {
    "q": "ai anomaly detection",
@@ -983,48 +983,58 @@
    "impr": 39
   },
   {
-   "q": "ai camera solutions",
-   "pos": 42.7,
-   "impr": 39
-  },
-  {
-   "q": "machinery safety management software for uk manufacturers",
-   "pos": 24.2,
-   "impr": 38
-  },
-  {
-   "q": "what does lti stand for",
-   "pos": 12.3,
-   "impr": 38
-  },
-  {
    "q": "ai cameras for construction",
    "pos": 21.3,
    "impr": 38
   },
   {
-   "q": "about vericut singapore",
-   "pos": 29.9,
+   "q": "machinery safety management software for uk manufacturers",
+   "pos": 24.2,
    "impr": 37
   },
   {
-   "q": "ai factory solution provider",
-   "pos": 23.9,
+   "q": "agent partner program",
+   "pos": 6.7,
    "impr": 37
   },
   {
-   "q": "swp \u0e04\u0e37\u0e2d",
-   "pos": 5.4,
-   "impr": 36
+   "q": "ai camera solutions",
+   "pos": 42.5,
+   "impr": 37
   },
   {
    "q": "ai construction site",
-   "pos": 13.2,
+   "pos": 13.6,
+   "impr": 37
+  },
+  {
+   "q": "what does lti stand for",
+   "pos": 12.5,
    "impr": 36
   },
   {
    "q": "cctv ai analytics software",
    "pos": 5.6,
+   "impr": 36
+  },
+  {
+   "q": "accident management software",
+   "pos": 46.8,
+   "impr": 36
+  },
+  {
+   "q": "ai for safety",
+   "pos": 20.0,
+   "impr": 36
+  },
+  {
+   "q": "swp \u0e04\u0e37\u0e2d",
+   "pos": 5.4,
+   "impr": 35
+  },
+  {
+   "q": "ai ergonomics software",
+   "pos": 33.2,
    "impr": 35
   },
   {
@@ -1033,28 +1043,18 @@
    "impr": 34
   },
   {
-   "q": "agent partner program",
-   "pos": 6.6,
+   "q": "about vericut singapore",
+   "pos": 31.0,
    "impr": 34
   },
   {
-   "q": "ai ergonomics software",
-   "pos": 33.3,
-   "impr": 34
-  },
-  {
-   "q": "construction technology trends",
-   "pos": 7.1,
+   "q": "define line of fire",
+   "pos": 8.0,
    "impr": 33
   },
   {
-   "q": "vehicle detection software",
-   "pos": 19.4,
-   "impr": 33
-  },
-  {
-   "q": "ai blind spot detection for warehouses",
-   "pos": 3.2,
+   "q": "dwss hk",
+   "pos": 8.9,
    "impr": 33
   },
   {
@@ -1063,59 +1063,59 @@
    "impr": 33
   },
   {
-   "q": "dwss hk",
-   "pos": 9.0,
-   "impr": 32
+   "q": "safety command center",
+   "pos": 4.4,
+   "impr": 31
   },
   {
-   "q": "safe work procedure singapore",
-   "pos": 9.3,
+   "q": "vehicle detection software",
+   "pos": 17.4,
    "impr": 31
   },
   {
    "q": "agv pedestrian interaction",
-   "pos": 49.6,
-   "impr": 31
-  },
-  {
-   "q": "ai agent for contractors",
-   "pos": 38.4,
-   "impr": 31
-  },
-  {
-   "q": "ai based safety monitoring system",
-   "pos": 16.9,
-   "impr": 31
-  },
-  {
-   "q": "agency partnership program",
-   "pos": 44.0,
+   "pos": 51.2,
    "impr": 30
   },
   {
-   "q": "9-1-1 call center intelligent video analytics",
-   "pos": 55.4,
-   "impr": 29
-  },
-  {
-   "q": "ai agents for contractors",
-   "pos": 39.0,
-   "impr": 29
-  },
-  {
    "q": "ai based cctv camera",
-   "pos": 61.6,
+   "pos": 62.0,
+   "impr": 30
+  },
+  {
+   "q": "ai blind spot detection for warehouses",
+   "pos": 3.4,
+   "impr": 30
+  },
+  {
+   "q": "agency partnership program",
+   "pos": 43.8,
    "impr": 29
+  },
+  {
+   "q": "safe work procedure singapore",
+   "pos": 9.7,
+   "impr": 28
+  },
+  {
+   "q": "9-1-1 call center intelligent video analytics",
+   "pos": 55.2,
+   "impr": 28
   },
   {
    "q": "access controls iot solutions",
-   "pos": 17.1,
-   "impr": 28
+   "pos": 15.1,
+   "impr": 27
+  },
+  {
+   "q": "ai agents for contractors",
+   "pos": 36.7,
+   "impr": 27
   },
   {
    "q": "ai cameras for construction safety",
-   "pos": 15.3,
-   "impr": 28
+   "pos": 15.4,
+   "impr": 27
   },
   {
    "q": "ai for ehs management",
@@ -1123,13 +1123,18 @@
    "impr": 27
   },
   {
-   "q": "smart site safety system",
-   "pos": 18.1,
+   "q": "ai agent for contractors",
+   "pos": 37.4,
    "impr": 26
   },
   {
-   "q": "\u0932\u093e\u0907\u0928 \u0911\u092b \u092b\u093e\u092f\u0930 \u0915\u094d\u092f\u093e \u0939\u0948",
-   "pos": 2.0,
+   "q": "ai based safety monitoring system",
+   "pos": 17.0,
+   "impr": 26
+  },
+  {
+   "q": "ai building safety software",
+   "pos": 16.2,
    "impr": 26
   },
   {
@@ -1138,13 +1143,8 @@
    "impr": 26
   },
   {
-   "q": "ivms for vehicles",
-   "pos": 39.8,
-   "impr": 25
-  },
-  {
-   "q": "ai agent for construction",
-   "pos": 36.8,
+   "q": "4s solution",
+   "pos": 13.6,
    "impr": 25
   },
   {
@@ -1153,59 +1153,54 @@
    "impr": 25
   },
   {
-   "q": "ai consultant for contractors",
-   "pos": 59.6,
+   "q": "ai ergonomie analyse",
+   "pos": 37.6,
    "impr": 25
   },
   {
-   "q": "lagging indicator in safety",
-   "pos": 12.6,
+   "q": "ivms for vehicles",
+   "pos": 39.8,
    "impr": 24
   },
   {
-   "q": "10 uses of satellite",
-   "pos": 3.8,
+   "q": "ai agent for construction",
+   "pos": 36.7,
    "impr": 24
   },
   {
    "q": "ai agents in construction",
-   "pos": 16.3,
+   "pos": 18.8,
    "impr": 24
+  },
+  {
+   "q": "ai consultant for contractors",
+   "pos": 59.2,
+   "impr": 24
+  },
+  {
+   "q": "lagging indicator in safety",
+   "pos": 13.1,
+   "impr": 23
+  },
+  {
+   "q": "\u0932\u093e\u0907\u0928 \u0911\u092b \u092b\u093e\u092f\u0930 \u0915\u094d\u092f\u093e \u0939\u0948",
+   "pos": 2.0,
+   "impr": 23
+  },
+  {
+   "q": "10 uses of satellite",
+   "pos": 3.6,
+   "impr": 23
   },
   {
    "q": "ai cctv surveillance",
-   "pos": 52.5,
-   "impr": 24
-  },
-  {
-   "q": "ai ergonomie analyse",
-   "pos": 37.4,
-   "impr": 24
-  },
-  {
-   "q": "construction safety management system",
-   "pos": 59.9,
+   "pos": 52.0,
    "impr": 23
   },
   {
-   "q": "vigent ai",
-   "pos": 4.3,
+   "q": "ai data annotation for waste management industry",
+   "pos": 59.2,
    "impr": 23
-  },
-  {
-   "q": "4s solution",
-   "pos": 14.4,
-   "impr": 23
-  },
-  {
-   "q": "ai building safety software",
-   "pos": 17.9,
-   "impr": 23
-  },
-  {
-   "q": "iot watch",
-   "pos": 5.8,
-   "impr": 22
   },
   {
    "q": "ai safety monitoring for construction sites",
@@ -1218,13 +1213,23 @@
    "impr": 22
   },
   {
-   "q": "que es la linea de fuego en seguridad industrial",
-   "pos": 3.9,
+   "q": "smart site safety system",
+   "pos": 18.5,
+   "impr": 22
+  },
+  {
+   "q": "vigent ai",
+   "pos": 4.4,
    "impr": 22
   },
   {
    "q": "access controls iot services",
-   "pos": 21.5,
+   "pos": 21.6,
+   "impr": 22
+  },
+  {
+   "q": "advanced ai features for construction surveillance cameras",
+   "pos": 25.3,
    "impr": 22
   },
   {
@@ -1233,48 +1238,23 @@
    "impr": 22
   },
   {
-   "q": "vi act",
-   "pos": 1.1,
-   "impr": 21
-  },
-  {
-   "q": "advanced ai features for construction surveillance cameras",
-   "pos": 25.7,
-   "impr": 21
-  },
-  {
    "q": "ai ergonomic assessment",
-   "pos": 31.3,
-   "impr": 21
+   "pos": 31.5,
+   "impr": 22
   },
   {
-   "q": "smart construction helmet",
-   "pos": 2.5,
-   "impr": 20
+   "q": "ai for manufacturing uptime",
+   "pos": 14.9,
+   "impr": 22
   },
   {
-   "q": "safety workflow automation platform in usa",
-   "pos": 32.2,
+   "q": "construction safety management system",
+   "pos": 62.8,
    "impr": 20
   },
   {
    "q": "without lti meaning",
    "pos": 4.5,
-   "impr": 20
-  },
-  {
-   "q": "agentic mdr for construction",
-   "pos": 59.9,
-   "impr": 20
-  },
-  {
-   "q": "ai agents in construction industry",
-   "pos": 35.8,
-   "impr": 20
-  },
-  {
-   "q": "ai cameras in construction safety",
-   "pos": 12.0,
    "impr": 20
   },
   {
@@ -1288,13 +1268,18 @@
    "impr": 20
   },
   {
-   "q": "smart helmet construction",
-   "pos": 1.6,
+   "q": "vi act",
+   "pos": 1.1,
    "impr": 19
   },
   {
-   "q": "ai theft detection camera",
-   "pos": 9.8,
+   "q": "smart helmet construction",
+   "pos": 1.5,
+   "impr": 19
+  },
+  {
+   "q": "iot watch",
+   "pos": 6.3,
    "impr": 19
   },
   {
@@ -1303,8 +1288,23 @@
    "impr": 19
   },
   {
-   "q": "what is line of fire?",
-   "pos": 5.3,
+   "q": "safety analytics software",
+   "pos": 17.7,
+   "impr": 19
+  },
+  {
+   "q": "safety workflow automation platform in usa",
+   "pos": 32.5,
+   "impr": 19
+  },
+  {
+   "q": "agentic mdr for construction",
+   "pos": 58.9,
+   "impr": 19
+  },
+  {
+   "q": "ai cameras in construction safety",
+   "pos": 12.0,
    "impr": 19
   },
   {
@@ -1313,13 +1313,18 @@
    "impr": 19
   },
   {
-   "q": "ai for cctv monitoring",
-   "pos": 4.2,
-   "impr": 19
+   "q": "smart construction helmet",
+   "pos": 2.7,
+   "impr": 18
   },
   {
-   "q": "safety analytics software",
-   "pos": 17.7,
+   "q": "ai theft detection camera",
+   "pos": 10.1,
+   "impr": 18
+  },
+  {
+   "q": "que es la linea de fuego en seguridad industrial",
+   "pos": 4.3,
    "impr": 18
   },
   {
@@ -1333,6 +1338,11 @@
    "impr": 18
   },
   {
+   "q": "ai for cctv monitoring",
+   "pos": 4.2,
+   "impr": 18
+  },
+  {
    "q": "open edge detection",
    "pos": 2.2,
    "impr": 17
@@ -1343,8 +1353,8 @@
    "impr": 17
   },
   {
-   "q": "agentic mdr for chemical manufacturing",
-   "pos": 59.9,
+   "q": "ai agents in construction industry",
+   "pos": 36.1,
    "impr": 17
   },
   {
@@ -1353,13 +1363,13 @@
    "impr": 17
   },
   {
-   "q": "ai cameras construction safety",
-   "pos": 12.4,
+   "q": "ai construction monitoring software demo",
+   "pos": 12.3,
    "impr": 17
   },
   {
-   "q": "ai construction monitoring software demo",
-   "pos": 12.3,
+   "q": "ai for environmental incident prevention",
+   "pos": 18.2,
    "impr": 17
   },
   {
@@ -1368,13 +1378,23 @@
    "impr": 16
   },
   {
+   "q": "line of fire hindi",
+   "pos": 3.8,
+   "impr": 16
+  },
+  {
+   "q": "what is line of fire?",
+   "pos": 5.1,
+   "impr": 16
+  },
+  {
    "q": "agentic ai in construction",
    "pos": 45.6,
    "impr": 16
   },
   {
-   "q": "agression detection",
-   "pos": 30.6,
+   "q": "agentic mdr for chemical manufacturing",
+   "pos": 60.4,
    "impr": 16
   },
   {
@@ -1383,8 +1403,13 @@
    "impr": 16
   },
   {
-   "q": "ai cctv surveillance system",
-   "pos": 6.8,
+   "q": "ai cameras construction safety",
+   "pos": 12.4,
+   "impr": 16
+  },
+  {
+   "q": "ai cctv camera kya hota hai",
+   "pos": 6.6,
    "impr": 16
   },
   {
@@ -1398,8 +1423,8 @@
    "impr": 16
   },
   {
-   "q": "ai for environmental incident prevention",
-   "pos": 18.6,
+   "q": "ai for manufacturing safety",
+   "pos": 6.2,
    "impr": 16
   },
   {
@@ -1408,13 +1433,8 @@
    "impr": 15
   },
   {
-   "q": "line of fire hindi",
-   "pos": 3.7,
-   "impr": 15
-  },
-  {
-   "q": "action reporting software",
-   "pos": 36.7,
+   "q": "agression detection",
+   "pos": 30.9,
    "impr": 15
   },
   {
@@ -1423,19 +1443,9 @@
    "impr": 15
   },
   {
-   "q": "ai based video surveillance",
-   "pos": 30.9,
+   "q": "ai cctv system",
+   "pos": 38.0,
    "impr": 15
-  },
-  {
-   "q": "ai cctv camera kya hota hai",
-   "pos": 6.5,
-   "impr": 15
-  },
-  {
-   "q": "hazard management software provider in usa",
-   "pos": 40.1,
-   "impr": 14
   },
   {
    "q": "what is dwss",
@@ -1443,8 +1453,18 @@
    "impr": 14
   },
   {
-   "q": "ai drone surveillance",
-   "pos": 56.6,
+   "q": "ai based video surveillance",
+   "pos": 32.3,
+   "impr": 14
+  },
+  {
+   "q": "ai cctv surveillance system",
+   "pos": 7.6,
+   "impr": 14
+  },
+  {
+   "q": "ai ergonomics",
+   "pos": 30.4,
    "impr": 14
   },
   {
@@ -1453,38 +1473,13 @@
    "impr": 14
   },
   {
-   "q": "ai ppe",
-   "pos": 2.4,
+   "q": "accident investigation data analysis software",
+   "pos": 44.4,
    "impr": 13
   },
   {
-   "q": "advanced ai safety training platforms",
-   "pos": 73.3,
-   "impr": 13
-  },
-  {
-   "q": "ai camera construction",
-   "pos": 15.4,
-   "impr": 13
-  },
-  {
-   "q": "ai cctv system",
-   "pos": 32.2,
-   "impr": 13
-  },
-  {
-   "q": "ai cctv systems",
-   "pos": 33.2,
-   "impr": 13
-  },
-  {
-   "q": "ai concealed weapons detection",
-   "pos": 14.6,
-   "impr": 13
-  },
-  {
-   "q": "ai construction platform examples",
-   "pos": 12.6,
+   "q": "action reporting software",
+   "pos": 37.2,
    "impr": 13
   },
   {
@@ -1493,8 +1488,8 @@
    "impr": 13
   },
   {
-   "q": "ai ergonomics",
-   "pos": 25.9,
+   "q": "ai drone surveillance",
+   "pos": 60.1,
    "impr": 13
   },
   {
@@ -1503,13 +1498,18 @@
    "impr": 13
   },
   {
-   "q": "accident investigation data analysis software",
-   "pos": 43.9,
+   "q": "ai ppe",
+   "pos": 2.5,
    "impr": 12
   },
   {
-   "q": "after a decade in service, which safety platforms do saudi operators still trust, and why?",
-   "pos": 5.9,
+   "q": "ppe detector",
+   "pos": 5.1,
+   "impr": 12
+  },
+  {
+   "q": "advanced ai safety training platforms",
+   "pos": 71.2,
    "impr": 12
   },
   {
@@ -1523,8 +1523,8 @@
    "impr": 12
   },
   {
-   "q": "ai enabled incident management",
-   "pos": 18.8,
+   "q": "ai concealed weapons detection",
+   "pos": 15.7,
    "impr": 12
   },
   {
@@ -1533,18 +1533,8 @@
    "impr": 12
   },
   {
-   "q": "digital accident report system for job sites",
-   "pos": 48.8,
-   "impr": 11
-  },
-  {
-   "q": "digital tracking system",
-   "pos": 10.5,
-   "impr": 11
-  },
-  {
-   "q": "ppe detector",
-   "pos": 5.5,
+   "q": "dzass",
+   "pos": 3.5,
    "impr": 11
   },
   {
@@ -1553,8 +1543,8 @@
    "impr": 11
   },
   {
-   "q": "ai assistant for contractors",
-   "pos": 39.7,
+   "q": "ai cctv systems",
+   "pos": 38.8,
    "impr": 11
   },
   {
@@ -1563,23 +1553,23 @@
    "impr": 11
   },
   {
+   "q": "ai enabled incident management",
+   "pos": 19.3,
+   "impr": 11
+  },
+  {
    "q": "ai for ehs software",
    "pos": 21.9,
    "impr": 11
   },
   {
-   "q": "dzass",
-   "pos": 2.9,
+   "q": "digital accident report system for job sites",
+   "pos": 49.2,
    "impr": 10
   },
   {
-   "q": "violence detection",
-   "pos": 24.9,
-   "impr": 10
-  },
-  {
-   "q": "911 operations intelligent video analytics",
-   "pos": 37.3,
+   "q": "hazard management software provider in usa",
+   "pos": 39.8,
    "impr": 10
   },
   {
@@ -1593,13 +1583,13 @@
    "impr": 10
   },
   {
-   "q": "ai analytic video software",
-   "pos": 13.1,
+   "q": "ai airport operations platform provider",
+   "pos": 48.4,
    "impr": 10
   },
   {
-   "q": "ai based gas analyzer market",
-   "pos": 44.3,
+   "q": "ai assistant for contractors",
+   "pos": 40.1,
    "impr": 10
   },
   {
@@ -1618,18 +1608,13 @@
    "impr": 9
   },
   {
-   "q": "anti collision sensor for cranes",
-   "pos": 39.9,
+   "q": "digital tracking system",
+   "pos": 10.9,
    "impr": 9
   },
   {
-   "q": "safety lti",
-   "pos": 4.7,
-   "impr": 9
-  },
-  {
-   "q": "safety pause meaning",
-   "pos": 8.7,
+   "q": "violence detection",
+   "pos": 25.2,
    "impr": 9
   },
   {
@@ -1638,28 +1623,33 @@
    "impr": 9
   },
   {
-   "q": "5 uses of satellite images",
-   "pos": 3.2,
+   "q": "911 operations intelligent video analytics",
+   "pos": 36.3,
    "impr": 9
   },
   {
-   "q": "ai agents for aec firm",
-   "pos": 53.9,
+   "q": "ai airport operations solution for airport authorities",
+   "pos": 79.9,
    "impr": 9
   },
   {
-   "q": "ai airport operations platform provider",
-   "pos": 48.0,
+   "q": "ai analytic video software",
+   "pos": 11.9,
    "impr": 9
   },
   {
    "q": "ai applications in construction",
-   "pos": 68.8,
+   "pos": 71.1,
    "impr": 9
   },
   {
    "q": "ai applications in construction industry",
    "pos": 70.2,
+   "impr": 9
+  },
+  {
+   "q": "ai camera construction",
+   "pos": 17.1,
    "impr": 9
   },
   {
@@ -1673,6 +1663,11 @@
    "impr": 9
   },
   {
+   "q": "ai construction platform examples",
+   "pos": 14.3,
+   "impr": 9
+  },
+  {
    "q": "ai defect management construction",
    "pos": 27.1,
    "impr": 9
@@ -1683,28 +1678,33 @@
    "impr": 9
   },
   {
-   "q": "ai for manufacturing productivity",
-   "pos": 8.3,
-   "impr": 9
-  },
-  {
    "q": "automated safety workflow software",
    "pos": 16.9,
    "impr": 8
   },
   {
-   "q": "computer vision development services",
-   "pos": 25.1,
+   "q": "anti collision sensor for cranes",
+   "pos": 38.0,
    "impr": 8
   },
   {
-   "q": "vss ai",
-   "pos": 4.8,
+   "q": "safety pause meaning",
+   "pos": 9.0,
+   "impr": 8
+  },
+  {
+   "q": "\"3d scanning construction\"",
+   "pos": 72.5,
    "impr": 8
   },
   {
    "q": "\"aircargo.fireflyz.com.my\" -site:aircargo.fireflyz.com.my -site:malaysiaairlines.com -site:facebook.com -site:instagram.com -site:threads.com -site:threads.net -site:linkedin.com -site:x.com -site:twitter.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:t.me -site:telegram.me -site:telegram.org -site:pinterest.com -site:vimeo.com",
    "pos": 5.5,
+   "impr": 8
+  },
+  {
+   "q": "\"automatic drone ai inspection with intelligent lae infrastructure\" under the lae sandbox.",
+   "pos": 1.0,
    "impr": 8
   },
   {
@@ -1738,18 +1738,28 @@
    "impr": 8
   },
   {
+   "q": "after a decade in service, which safety platforms do saudi operators still trust, and why?",
+   "pos": 5.2,
+   "impr": 8
+  },
+  {
    "q": "agentic ai for workplace safety and health",
    "pos": 8.2,
    "impr": 8
   },
   {
-   "q": "ai airport operations solution for airport authorities",
-   "pos": 78.0,
+   "q": "ai agents for quality management in manufacturing",
+   "pos": 29.2,
    "impr": 8
   },
   {
    "q": "ai drone traffic management",
    "pos": 40.2,
+   "impr": 8
+  },
+  {
+   "q": "ai ergonomic assessment tool",
+   "pos": 34.9,
    "impr": 8
   },
   {
@@ -1759,7 +1769,12 @@
   },
   {
    "q": "ai for incident prevention",
-   "pos": 30.9,
+   "pos": 34.4,
+   "impr": 8
+  },
+  {
+   "q": "ai for manufacturing productivity",
+   "pos": 9.1,
    "impr": 8
   },
   {
@@ -1778,23 +1793,38 @@
    "impr": 7
   },
   {
+   "q": "safety lti",
+   "pos": 4.9,
+   "impr": 7
+  },
+  {
    "q": "vehicle safety technology",
    "pos": 4.6,
    "impr": 7
   },
   {
-   "q": "\"3d scanning construction\"",
-   "pos": 72.3,
+   "q": "vss ai",
+   "pos": 5.3,
    "impr": 7
   },
   {
-   "q": "4s safety",
-   "pos": 32.9,
+   "q": "agent construction",
+   "pos": 36.9,
    "impr": 7
   },
   {
    "q": "ai anomaly detection and action",
    "pos": 17.7,
+   "impr": 7
+  },
+  {
+   "q": "ai anomaly detection solutions",
+   "pos": 27.0,
+   "impr": 7
+  },
+  {
+   "q": "ai based gas analyzer market",
+   "pos": 47.3,
    "impr": 7
   },
   {
@@ -1810,11 +1840,6 @@
   {
    "q": "ai environmental health and safety",
    "pos": 19.0,
-   "impr": 7
-  },
-  {
-   "q": "ai ergonomic assessment tool",
-   "pos": 37.4,
    "impr": 7
   },
   {
@@ -1848,13 +1873,18 @@
    "impr": 6
   },
   {
-   "q": "\"tech-enabled solutions for tracking health and safety in flexible offices",
-   "pos": 13.5,
+   "q": "4s label",
+   "pos": 29.7,
    "impr": 6
   },
   {
-   "q": "4s label",
-   "pos": 29.7,
+   "q": "4s safety",
+   "pos": 36.8,
+   "impr": 6
+  },
+  {
+   "q": "5 uses of satellite images",
+   "pos": 2.7,
    "impr": 6
   },
   {
@@ -1868,8 +1898,8 @@
    "impr": 6
   },
   {
-   "q": "agent construction",
-   "pos": 31.2,
+   "q": "actuate ai",
+   "pos": 51.8,
    "impr": 6
   },
   {
@@ -1878,23 +1908,18 @@
    "impr": 6
   },
   {
+   "q": "ai agents for aec firm",
+   "pos": 48.3,
+   "impr": 6
+  },
+  {
    "q": "ai airport operations tools",
    "pos": 61.0,
    "impr": 6
   },
   {
-   "q": "ai analytics for security",
-   "pos": 78.5,
-   "impr": 6
-  },
-  {
    "q": "ai and safety",
    "pos": 21.7,
-   "impr": 6
-  },
-  {
-   "q": "ai anomaly detection solutions",
-   "pos": 28.2,
    "impr": 6
   },
   {
@@ -1905,11 +1930,6 @@
   {
    "q": "ai cctv video analytics malaysia",
    "pos": 10.0,
-   "impr": 6
-  },
-  {
-   "q": "ai collision avoidance system",
-   "pos": 36.3,
    "impr": 6
   },
   {
@@ -1928,6 +1948,11 @@
    "impr": 6
   },
   {
+   "q": "ai for safety management",
+   "pos": 50.3,
+   "impr": 6
+  },
+  {
    "q": "best digital tools for workplace safety",
    "pos": 78.4,
    "impr": 5
@@ -1943,13 +1968,8 @@
    "impr": 5
   },
   {
-   "q": "a safety and ehs leader is comparing physical ai platforms that may update models or adapt to new conditions. which controls are needed for model validation, behavior limits, software changes, human override, and incident traceability?",
-   "pos": 6.8,
-   "impr": 5
-  },
-  {
-   "q": "actuate ai",
-   "pos": 52.6,
+   "q": "african haul truck",
+   "pos": 15.6,
    "impr": 5
   },
   {
@@ -1958,18 +1978,13 @@
    "impr": 5
   },
   {
-   "q": "ai agents for quality management in manufacturing",
-   "pos": 40.4,
+   "q": "ai analytics for security",
+   "pos": 79.2,
    "impr": 5
   },
   {
    "q": "ai applications in mining",
    "pos": 73.8,
-   "impr": 5
-  },
-  {
-   "q": "ai based cctv",
-   "pos": 9.4,
    "impr": 5
   },
   {
@@ -1983,6 +1998,11 @@
    "impr": 5
   },
   {
+   "q": "ai collision avoidance system",
+   "pos": 39.6,
+   "impr": 5
+  },
+  {
    "q": "ai construction cameras",
    "pos": 28.2,
    "impr": 5
@@ -1993,13 +2013,13 @@
    "impr": 5
   },
   {
-   "q": "ai facial recognition attendance system",
-   "pos": 25.4,
+   "q": "ai fleet management solution ksa",
+   "pos": 12.0,
    "impr": 5
   },
   {
-   "q": "ai fleet management solution ksa",
-   "pos": 12.0,
+   "q": "ai for production monitoring",
+   "pos": 29.2,
    "impr": 5
   },
   {
@@ -2038,6 +2058,11 @@
    "impr": 4
   },
   {
+   "q": "a safety and ehs leader is comparing physical ai platforms that may update models or adapt to new conditions. which controls are needed for model validation, behavior limits, software changes, human override, and incident traceability?",
+   "pos": 6.8,
+   "impr": 4
+  },
+  {
    "q": "aarc systems",
    "pos": 24.2,
    "impr": 4
@@ -2055,11 +2080,6 @@
   {
    "q": "active safety",
    "pos": 76.8,
-   "impr": 4
-  },
-  {
-   "q": "activestate",
-   "pos": 39.2,
    "impr": 4
   },
   {
@@ -2103,16 +2123,6 @@
    "impr": 4
   },
   {
-   "q": "ai agents for construction industry",
-   "pos": 19.8,
-   "impr": 4
-  },
-  {
-   "q": "ai and quality management",
-   "pos": 72.8,
-   "impr": 4
-  },
-  {
    "q": "ai at the edge",
    "pos": 28.0,
    "impr": 4
@@ -2133,11 +2143,6 @@
    "impr": 4
   },
   {
-   "q": "ai camera inventory management",
-   "pos": 65.8,
-   "impr": 4
-  },
-  {
    "q": "ai camera to detect theft",
    "pos": 9.2,
    "impr": 4
@@ -2155,16 +2160,6 @@
   {
    "q": "ai construction qa software",
    "pos": 9.0,
-   "impr": 4
-  },
-  {
-   "q": "ai damage detection",
-   "pos": 96.5,
-   "impr": 4
-  },
-  {
-   "q": "ai drone inspection",
-   "pos": 18.2,
    "impr": 4
   },
   {
@@ -2198,33 +2193,13 @@
    "impr": 4
   },
   {
-   "q": "smart safety helmets",
-   "pos": 2.3,
-   "impr": 3
-  },
-  {
-   "q": "intelligent safety helmet",
-   "pos": 7.7,
-   "impr": 3
-  },
-  {
    "q": "smoking detection",
    "pos": 28.7,
    "impr": 3
   },
   {
-   "q": "stop work",
-   "pos": 6.0,
-   "impr": 3
-  },
-  {
    "q": "\"ai detection\" -image",
    "pos": 17.7,
-   "impr": 3
-  },
-  {
-   "q": "\"automatic drone ai inspection with intelligent lae infrastructure\" under the lae sandbox.",
-   "pos": 1.0,
    "impr": 3
   },
   {
@@ -2278,6 +2253,11 @@
    "impr": 3
   },
   {
+   "q": "activestate",
+   "pos": 48.3,
+   "impr": 3
+  },
+  {
    "q": "actuate ai gun detection",
    "pos": 60.3,
    "impr": 3
@@ -2308,13 +2288,18 @@
    "impr": 3
   },
   {
-   "q": "ai agents in construction erp",
-   "pos": 29.3,
+   "q": "ai airport inspection applications",
+   "pos": 10.3,
    "impr": 3
   },
   {
-   "q": "ai airport inspection applications",
-   "pos": 10.3,
+   "q": "ai airport operations software",
+   "pos": 47.7,
+   "impr": 3
+  },
+  {
+   "q": "ai and quality management",
+   "pos": 79.7,
    "impr": 3
   },
   {
@@ -2328,8 +2313,13 @@
    "impr": 3
   },
   {
-   "q": "ai camera heftruck",
-   "pos": 86.0,
+   "q": "ai at edge",
+   "pos": 81.7,
+   "impr": 3
+  },
+  {
+   "q": "ai based cctv",
+   "pos": 9.7,
    "impr": 3
   },
   {
@@ -2383,11 +2373,6 @@
    "impr": 3
   },
   {
-   "q": "ai construction platform",
-   "pos": 86.0,
-   "impr": 3
-  },
-  {
    "q": "ai construction security automation system",
    "pos": 52.0,
    "impr": 3
@@ -2403,6 +2388,11 @@
    "impr": 3
   },
   {
+   "q": "ai damage detection",
+   "pos": 97.0,
+   "impr": 3
+  },
+  {
    "q": "ai data center fire",
    "pos": 17.7,
    "impr": 3
@@ -2410,6 +2400,11 @@
   {
    "q": "ai driven video monitoring services",
    "pos": 17.3,
+   "impr": 3
+  },
+  {
+   "q": "ai facial recognition attendance system",
+   "pos": 25.7,
    "impr": 3
   },
   {
@@ -2428,8 +2423,8 @@
    "impr": 3
   },
   {
-   "q": "ai for construction company",
-   "pos": 36.3,
+   "q": "ai for construction",
+   "pos": 13.3,
    "impr": 3
   },
   {
@@ -2473,13 +2468,13 @@
    "impr": 2
   },
   {
-   "q": "teleport cisco",
-   "pos": 10.0,
+   "q": "stop work",
+   "pos": 5.5,
    "impr": 2
   },
   {
-   "q": "weather station for construction",
-   "pos": 7.0,
+   "q": "teleport cisco",
+   "pos": 10.0,
    "impr": 2
   },
   {
@@ -2505,6 +2500,11 @@
   {
    "q": "\"singapore\" singapore (\"chemical spill\" or \"factory fire\" or explosion or \"gas leak\" or \"industrial accident\") news -site:instagram.com -site:facebook.com -site:twitter.com -site:x.com -site:tiktok.com -site:reddit.com -site:linkedin.com",
    "pos": 8.5,
+   "impr": 2
+  },
+  {
+   "q": "\"tech-enabled solutions for tracking health and safety in flexible offices",
+   "pos": 14.5,
    "impr": 2
   },
   {
@@ -2578,11 +2578,6 @@
    "impr": 2
   },
   {
-   "q": "accident reporting software",
-   "pos": 31.0,
-   "impr": 2
-  },
-  {
    "q": "acronym cam",
    "pos": 80.5,
    "impr": 2
@@ -2593,8 +2588,8 @@
    "impr": 2
   },
   {
-   "q": "ad hoc crane solutions",
-   "pos": 100.0,
+   "q": "advanced visual anomaly detection",
+   "pos": 35.5,
    "impr": 2
   },
   {
@@ -2623,11 +2618,6 @@
    "impr": 2
   },
   {
-   "q": "ai agent construction",
-   "pos": 8.0,
-   "impr": 2
-  },
-  {
    "q": "ai agent for proactive data health monitoring",
    "pos": 5.0,
    "impr": 2
@@ -2648,6 +2638,16 @@
    "impr": 2
   },
   {
+   "q": "ai agents for construction industry",
+   "pos": 21.0,
+   "impr": 2
+  },
+  {
+   "q": "ai agents in construction erp",
+   "pos": 27.0,
+   "impr": 2
+  },
+  {
    "q": "ai airport construction tools",
    "pos": 15.0,
    "impr": 2
@@ -2655,11 +2655,6 @@
   {
    "q": "ai airport inspection",
    "pos": 13.0,
-   "impr": 2
-  },
-  {
-   "q": "ai airport operations software",
-   "pos": 48.0,
    "impr": 2
   },
   {
@@ -2693,11 +2688,6 @@
    "impr": 2
   },
   {
-   "q": "ai at edge",
-   "pos": 81.5,
-   "impr": 2
-  },
-  {
    "q": "ai automation for construction companies",
    "pos": 47.0,
    "impr": 2
@@ -2713,13 +2703,18 @@
    "impr": 2
   },
   {
-   "q": "ai camera monitoring system",
-   "pos": 21.0,
+   "q": "ai camera heftruck",
+   "pos": 85.0,
    "impr": 2
   },
   {
-   "q": "ai camera solution",
-   "pos": 18.0,
+   "q": "ai camera inventory management",
+   "pos": 67.5,
+   "impr": 2
+  },
+  {
+   "q": "ai camera monitoring system",
+   "pos": 21.0,
    "impr": 2
   },
   {
@@ -2763,6 +2758,11 @@
    "impr": 2
   },
   {
+   "q": "ai construction platform",
+   "pos": 80.5,
+   "impr": 2
+  },
+  {
    "q": "ai construction site monitoring robot",
    "pos": 9.5,
    "impr": 2
@@ -2803,11 +2803,6 @@
    "impr": 2
   },
   {
-   "q": "ai facility management",
-   "pos": 47.0,
-   "impr": 2
-  },
-  {
    "q": "ai features in safety management systems",
    "pos": 1.0,
    "impr": 2
@@ -2823,23 +2818,18 @@
    "impr": 2
   },
   {
-   "q": "ai firearm detect",
-   "pos": 31.5,
-   "impr": 2
-  },
-  {
    "q": "ai for anomaly detection",
    "pos": 30.0,
    "impr": 2
   },
   {
-   "q": "ai for construction",
-   "pos": 12.5,
+   "q": "ai for construction and field services",
+   "pos": 41.5,
    "impr": 2
   },
   {
-   "q": "ai for construction and field services",
-   "pos": 41.5,
+   "q": "ai for construction company",
+   "pos": 37.0,
    "impr": 2
   },
   {
@@ -2860,6 +2850,16 @@
   {
    "q": "ai for manufacturing process monitoring",
    "pos": 28.5,
+   "impr": 2
+  },
+  {
+   "q": "ai for property maintenance",
+   "pos": 10.0,
+   "impr": 2
+  },
+  {
+   "q": "ai for safety professionals",
+   "pos": 45.5,
    "impr": 2
   },
   {
@@ -2888,11 +2888,6 @@
    "impr": 1
   },
   {
-   "q": "\"ai cctv monitoring",
-   "pos": 19.0,
-   "impr": 1
-  },
-  {
    "q": "\"ai detection\" -image * *",
    "pos": 23.0,
    "impr": 1
@@ -2900,11 +2895,6 @@
   {
    "q": "\"ai risk assessment",
    "pos": 5.0,
-   "impr": 1
-  },
-  {
-   "q": "\"ai video surveillance",
-   "pos": 40.0,
    "impr": 1
   },
   {
@@ -2923,13 +2913,13 @@
    "impr": 1
   },
   {
-   "q": "\"high-flow-through logistics po\"",
-   "pos": 7.0,
+   "q": "\"hazmat\" or \"hazardous material\" or \"hazardous substance\" or \"gas leak\" or \"suspicious substance\"",
+   "pos": 2.0,
    "impr": 1
   },
   {
-   "q": "\"ia models\" and \"quality control\" filetype:pdf",
-   "pos": 1.0,
+   "q": "\"high-flow-through logistics po\"",
+   "pos": 7.0,
    "impr": 1
   },
   {
@@ -2960,11 +2950,6 @@
   {
    "q": "\"trends and technologies inc\" -site:trends.com.ph -site:facebook.com -site:instagram.com -site:threads.com -site:threads.net -site:linkedin.com -site:x.com -site:twitter.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:t.me -site:telegram.me -site:telegram.org -site:pinterest.com -site:vimeo.com",
    "pos": 2.0,
-   "impr": 1
-  },
-  {
-   "q": "'s vss'",
-   "pos": 1.0,
    "impr": 1
   },
   {
@@ -3013,11 +2998,6 @@
    "impr": 1
   },
   {
-   "q": "24 hour construction site surveillance",
-   "pos": 25.0,
-   "impr": 1
-  },
-  {
    "q": "24/7 manufacturing plant surveillance",
    "pos": 47.0,
    "impr": 1
@@ -3048,18 +3028,8 @@
    "impr": 1
   },
   {
-   "q": "4s chinese",
-   "pos": 10.0,
-   "impr": 1
-  },
-  {
    "q": "4s devb",
    "pos": 6.0,
-   "impr": 1
-  },
-  {
-   "q": "4s in safety",
-   "pos": 1.0,
    "impr": 1
   },
   {
@@ -3080,6 +3050,11 @@
   {
    "q": "?",
    "pos": 4.0,
+   "impr": 1
+  },
+  {
+   "q": "a cam",
+   "pos": 77.0,
    "impr": 1
   },
   {
@@ -3193,6 +3168,11 @@
    "impr": 1
   },
   {
+   "q": "accident reporting software",
+   "pos": 41.0,
+   "impr": 1
+  },
+  {
    "q": "acidentes de trabalho",
    "pos": 1.0,
    "impr": 1
@@ -3253,13 +3233,13 @@
    "impr": 1
   },
   {
-   "q": "advanced visual anomaly detection",
-   "pos": 31.0,
+   "q": "advanced workplace safety stack",
+   "pos": 75.0,
    "impr": 1
   },
   {
-   "q": "advanced workplace safety stack",
-   "pos": 75.0,
+   "q": "advantages of robots in construction",
+   "pos": 7.0,
    "impr": 1
   },
   {
@@ -3300,11 +3280,6 @@
   {
    "q": "agentic ai video analytics",
    "pos": 1.0,
-   "impr": 1
-  },
-  {
-   "q": "agentic quality management",
-   "pos": 94.0,
    "impr": 1
   },
   {
@@ -3468,6 +3443,11 @@
    "impr": 1
   },
   {
+   "q": "ai camera solution",
+   "pos": 26.0,
+   "impr": 1
+  },
+  {
    "q": "ai cameras construction",
    "pos": 17.0,
    "impr": 1
@@ -3475,11 +3455,6 @@
   {
    "q": "ai cameras for business",
    "pos": 5.0,
-   "impr": 1
-  },
-  {
-   "q": "ai can quality inspection for beverage manufacturing",
-   "pos": 69.0,
    "impr": 1
   },
   {
@@ -3603,6 +3578,11 @@
    "impr": 1
   },
   {
+   "q": "ai drone inspection",
+   "pos": 20.0,
+   "impr": 1
+  },
+  {
    "q": "ai drone inspection system",
    "pos": 75.0,
    "impr": 1
@@ -3643,8 +3623,18 @@
    "impr": 1
   },
   {
+   "q": "ai facility management",
+   "pos": 9.0,
+   "impr": 1
+  },
+  {
    "q": "ai fall protection harness system",
    "pos": 11.0,
+   "impr": 1
+  },
+  {
+   "q": "ai firearm detect",
+   "pos": 56.0,
    "impr": 1
   },
   {
@@ -3668,18 +3658,8 @@
    "impr": 1
   },
   {
-   "q": "ai for construction projects",
-   "pos": 9.0,
-   "impr": 1
-  },
-  {
    "q": "ai for construction safety reporting",
    "pos": 9.0,
-   "impr": 1
-  },
-  {
-   "q": "ai for edge",
-   "pos": 11.0,
    "impr": 1
   },
   {
@@ -3695,6 +3675,21 @@
   {
    "q": "ai for manufacturing quality control",
    "pos": 13.0,
+   "impr": 1
+  },
+  {
+   "q": "ai for manufacturing workflows in 2026",
+   "pos": 3.0,
+   "impr": 1
+  },
+  {
+   "q": "ai for quality management",
+   "pos": 47.0,
+   "impr": 1
+  },
+  {
+   "q": "ai for root cause analysis of quality issues in manufacturing",
+   "pos": 46.0,
    "impr": 1
   }
  ]
